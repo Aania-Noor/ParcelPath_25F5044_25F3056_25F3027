@@ -331,396 +331,71 @@
 # 
 
 # MAIN MENUE
-
-# 
-
-# &#x20;
-
-# 
+<img width="888" height="748" alt="image" src="https://github.com/user-attachments/assets/f350b085-819b-4008-9d4a-f9c04b5d131f" />
 
 # 1.Customer Registration
+<img width="726" height="907" alt="image" src="https://github.com/user-attachments/assets/365a2969-2988-41f8-9030-4233c18e3b8a" />
 
-# &#x20;
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
 
 # 2.Parcel Registration
-
-# &#x20;
-
-# 
-
-# 
-
-# 
-
-# 
-
-# &#x09;
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
+<img width="940" height="823" alt="image" src="https://github.com/user-attachments/assets/564c053c-be2d-4ee4-93a7-93c79e362e09" />
 
 # 3.Parcel Searching
-
-# 
-
-# &#x20;
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
+<img width="788" height="997" alt="image" src="https://github.com/user-attachments/assets/ab99cb26-17ad-43db-8d2c-51654f039e58" />
 
 # 4.Normal Delivery Request
-
-# 
-
-# 
-
-# &#x20;
-
-# 
-
-# 
-
-# 
-
-# &#x09;
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
+<img width="723" height="757" alt="image" src="https://github.com/user-attachments/assets/7519a833-9782-4063-97b2-fa81a42bcb63" />
 
 # 5.Urgent Delivery Request
 
-# 
-
-# &#x20;
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
+<img width="750" height="778" alt="image" src="https://github.com/user-attachments/assets/71d1b6c2-10a8-4d29-8b0d-cb8e558b10b7" />
 
 # 6.Process next Delivery
+<img width="940" height="401" alt="image" src="https://github.com/user-attachments/assets/36b47d49-0f28-4503-b8ba-f24a70066582" />
 
-# 
-
-# 
-
-# &#x20;
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
 
 # 7.Mark Parcel as Delivered
 
-# 
-
-# &#x20;
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
+<img width="703" height="745" alt="image" src="https://github.com/user-attachments/assets/4c8ba475-069e-4bbd-a31d-8517d78306cf" />
 
 # 8.Undo Last Operation
 
-# 
+<img width="703" height="709" alt="image" src="https://github.com/user-attachments/assets/9306e383-acbd-4c49-8435-c2d6ecbbe650" />
 
-# &#x20;
+# 9.	Display Pending Deliveries
+<img width="940" height="449" alt="image" src="https://github.com/user-attachments/assets/785d26f6-4237-42fa-9343-eb1fe01e3e96" />
 
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 9\.	Display Pending Deliveries
-
-# 
-
-# 
-
-# &#x20;
-
-# 
 
 # 10.Display Parcel Records
-
-# &#x20;
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
+<img width="940" height="496" alt="image" src="https://github.com/user-attachments/assets/a2082fe1-bd1d-48f8-8f3c-3c032f24d7d5" />
 
 # 11.Display / Manage City Network
 
-# 
-
-# 
-
-# &#x20;
-
-# 
-
-# 
-
-# 
-
-# 
+<img width="935" height="938" alt="image" src="https://github.com/user-attachments/assets/262675e9-7698-4d52-b658-17671a0d7725" />
 
 # 12.BFS Network Traversal
 
-# &#x20;
+<img width="940" height="142" alt="image" src="https://github.com/user-attachments/assets/509be8cc-127a-4461-9125-b3b11eb8f59a" />
+
 
 # 13.DFS Network Traversal
 
-# &#x20;
+<img width="940" height="136" alt="image" src="https://github.com/user-attachments/assets/e43330b1-da1c-43d8-b227-bd42e10d58bf" />
+
 
 # 14.Find Shortest Delivery Route
-
-# 
-
-# &#x20;
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
+<img width="940" height="652" alt="image" src="https://github.com/user-attachments/assets/ab4ae8c7-e4f9-47aa-b755-d3ee170df576" />
 
 # 15.Generate Minimum Delivery Network
 
-# 
-
-# 
-
-# &#x20;
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
+<img width="804" height="984" alt="image" src="https://github.com/user-attachments/assets/770cdc5b-cde5-4b1c-b728-d1c96338cc88" />
 
 # 16.Compare BST and AVL Performance
-
-# 
-
-# 
-
-# &#x20;
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
+<img width="940" height="824" alt="image" src="https://github.com/user-attachments/assets/8873a61a-de99-4fb7-a631-cef267e7d1b4" />
 
 # 17.Display System Statistics
 
-# 
-
-# &#x20;
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
+<img width="822" height="867" alt="image" src="https://github.com/user-attachments/assets/8f9b347b-e227-4a5f-a437-ef09a3a7354f" />
 
 # 18.Exit
-
-# &#x20;
-
-# 
-
+<img width="940" height="347" alt="image" src="https://github.com/user-attachments/assets/cb5ea15b-27a9-4384-bb1d-f9a6b5933b9b" />
