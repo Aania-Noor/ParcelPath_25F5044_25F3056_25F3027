@@ -1,6 +1,5 @@
 #include <iostream>
 #include <string>
-
 #include "Customer.h"
 #include "Parcel.h"
 #include "HashTable.h"
@@ -382,7 +381,7 @@ void displayStatistics(AppData& app) {
 }
 
 void showMenu() {
-    cout << "\nROUTEWISE DELIVERY SYSTEM:\n"
+    cout << "\n==========ROUTEWISE DELIVERY SYSTEM==========\n"
         << " 1. Register Customer\n"
         << " 2. Register Parcel\n"
         << " 3. Search Parcel\n"
